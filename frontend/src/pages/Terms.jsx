@@ -30,6 +30,7 @@ const CONTENTS = [
     group: 'Content on CVIQ',
     items: [
       { id: 'intellectual-property', label: 'Intellectual Property' },
+      { id: 'ai-generated-content', label: 'AI-Generated Content' },
       { id: 'data-usage', label: 'Data Usage & Privacy' },
     ],
   },
@@ -173,12 +174,21 @@ export default function Terms() {
 
           <section id="user-responsibilities" className="legal-section">
             <h2>User Responsibilities</h2>
+            <p>
+              CVIQ is designed to help users present their genuine skills, qualifications, and
+              professional experience as effectively as possible. It is not a tool for fabricating
+              or misrepresenting information.
+            </p>
+            <p>By using CVIQ, users agree to:</p>
             <ul>
-              <li>Accurate information must be provided when using CVIQ.</li>
-              <li>Users must not upload unlawful, harmful, or infringing content.</li>
+              <li>Provide accurate and truthful information, including qualifications, employment history, and professional experience.</li>
+              <li>Not use CVIQ to invent, embellish, or misrepresent credentials, job titles, responsibilities, or any other material facts.</li>
+              <li>Review all AI-generated content before submitting it to employers, recruiters, or any third party.</li>
+              <li>Take full responsibility for the accuracy of any CV or document submitted to a third party.</li>
+              <li>Not upload unlawful, harmful, or infringing content.</li>
               <li>
-                Misuse of CVIQ systems, including attempts to reverse-engineer, disrupt, or interfere
-                with platform functionality, is prohibited.
+                Refrain from misusing CVIQ systems, including attempts to reverse-engineer, disrupt, or interfere
+                with platform functionality.
               </li>
             </ul>
           </section>
@@ -227,6 +237,21 @@ export default function Terms() {
               All CVIQ content, branding, algorithms, and materials are owned by CVIQ. Users retain
               ownership of uploaded CVs and documents but grant CVIQ a licence to process them for
               service delivery.
+            </p>
+          </section>
+
+          <section id="ai-generated-content" className="legal-section">
+            <h2>AI-Generated Content</h2>
+            <p>
+              Content produced by CVIQ's AI features is generated based on information provided by
+              the user. It is a drafting aid, not a guarantee of accuracy, completeness, or
+              suitability. Users must review and edit all AI-generated output to ensure it accurately
+              reflects their own experience and meets the requirements of any role or organisation
+              they are applying to.
+            </p>
+            <p>
+              CVIQ accepts no responsibility for inaccuracies in AI-generated content that arise
+              from incomplete, incorrect, or misleading information provided by the user.
             </p>
           </section>
 
